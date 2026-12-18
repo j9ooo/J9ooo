@@ -1,6 +1,7 @@
 # Hi, I'm Jumanah 👋
 
 **UI/UX Designer & UX Writer** based in Riyadh, Saudi Arabia 🇸🇦
+
 I design bilingual (Arabic / English) digital products — from research and flows to polished interfaces and the words inside them.
 
 ## What I do
