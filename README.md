@@ -13,7 +13,7 @@ I design bilingual (Arabic / English) digital products — from research and flo
 ## Highlights
 - 🛡️ **Shield (رادع)** — designed and built solo an iOS & Apple Watch app for pacemaker users, live on the App Store
 - 🏆 **Finalist** — Amd Fintech Hackathon (Tuwaiq × Alinma Bank, 2,800+ teams)
-- 🚀 **Ansejah (أنسجة)** — product designer & UX lead for an AI career platform in The Garage incubator
+- 💼 **UI/UX Design Intern at WOTN** — event products for solutions by stc at Black Hat 2026, Darah, Ekhaa and more
 - 🍎 **Apple Developer Academy** graduate (Tuwaiq, full-year cohort, 2026)
 
 ## Projects here
@@ -21,4 +21,4 @@ I design bilingual (Arabic / English) digital products — from research and flo
 - 🧩 [design-workspace](https://github.com/j9ooo/design-workspace) — Arabic RTL design-system workspace (HTML)
 
 ## Find me
-[Portfolio](https://jumanah-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/jumana-aldowaish)
+[Portfolio](https://jumanah-portfolio.netlify.app) · [Behance](https://www.behance.net/Jumanahald) · [LinkedIn](https://www.linkedin.com/in/jumana-aldowaish)
